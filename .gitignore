@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Competition data (do not commit, per Kaggle rules)
+data/
+*.csv
+*.parquet
